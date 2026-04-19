@@ -1,0 +1,10 @@
+__pycache__/
+.vscode/
+.ipynb_checkpoints/
+data/
+*.tiff
+*.tif
+model/
+img/
+node_modules/
+frontend/dist/
